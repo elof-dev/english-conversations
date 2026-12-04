@@ -1,0 +1,749 @@
+[
+  {
+    "id": "open-relationships",
+    "category": "Amour et relations",
+    "title": "Les relations ouvertes",
+    "description": "L'exclusivité est-elle indispensable pour aimer quelqu'un ?",
+    "context": "Emma et Lucas discutent autour d'un café après avoir appris que Thomas et Julie, deux amis communs, ont ouvert leur relation.",
+    "sentences": [
+      {
+        "speaker": "Emma",
+        "fr": "Tu savais que Thomas et Julie avaient décidé d'avoir une relation ouverte ?",
+        "en": [
+          "Did you know Thomas and Julie had decided to open up their relationship?",
+          "Did you know Thomas and Julie had decided to have an open relationship?",
+          "Had you heard that Thomas and Julie had agreed to see other people?"
+        ]
+      },
+      {
+        "speaker": "Lucas",
+        "fr": "Sérieusement ?",
+        "en": [
+          "Seriously?",
+          "Really?",
+          "Are you serious?"
+        ]
+      },
+      {
+        "speaker": "Lucas",
+        "fr": "Je pensais qu'ils étaient plutôt traditionnels sur ce genre de choses.",
+        "en": [
+          "I thought they were pretty traditional about that kind of thing.",
+          "I always thought they had a fairly conventional view of relationships.",
+          "I'd have thought they were quite traditional when it came to things like that."
+        ]
+      },
+      {
+        "speaker": "Emma",
+        "fr": "Moi aussi.",
+        "en": [
+          "Me too.",
+          "So did I.",
+          "Same here."
+        ]
+      },
+      {
+        "speaker": "Emma",
+        "fr": "Apparemment, c'est Julie qui a abordé le sujet en premier.",
+        "en": [
+          "Apparently, Julie was the one who brought it up first.",
+          "From what I've heard, Julie was the first to raise the subject.",
+          "Apparently, it was Julie who started that conversation."
+        ]
+      },
+      {
+        "speaker": "Lucas",
+        "fr": "Et Thomas l'a bien pris ?",
+        "en": [
+          "And did Thomas take it well?",
+          "How did Thomas react to that?",
+          "Was Thomas okay with it?"
+        ]
+      },
+      {
+        "speaker": "Emma",
+        "fr": "Au début, pas vraiment.",
+        "en": [
+          "Not really, at first.",
+          "Initially, not so much.",
+          "Not to begin with."
+        ]
+      },
+      {
+        "speaker": "Emma",
+        "fr": "Il avait peur qu'elle ne soit plus amoureuse de lui.",
+        "en": [
+          "He was afraid she wasn't in love with him anymore.",
+          "He was worried she'd fallen out of love with him.",
+          "He feared she no longer loved him."
+        ]
+      },
+      {
+        "speaker": "Lucas",
+        "fr": "Je peux comprendre.",
+        "en": [
+          "I can understand that.",
+          "I get it.",
+          "That's understandable."
+        ]
+      },
+      {
+        "speaker": "Lucas",
+        "fr": "À sa place, je me serais probablement posé les mêmes questions.",
+        "en": [
+          "If I'd been in his shoes, I probably would've asked myself the same questions.",
+          "I would've probably wondered the same things if I'd been him.",
+          "In his position, I think I'd have had the same doubts."
+        ]
+      },
+      {
+        "speaker": "Emma",
+        "fr": "Oui, mais est-ce que le fait d'être attiré par quelqu'un d'autre signifie forcément qu'on aime moins son partenaire ?",
+        "en": [
+          "Yeah, but does being attracted to someone else necessarily mean you love your partner less?",
+          "Sure, but just because you're attracted to someone else, does that mean you love your partner any less?",
+          "Right, but is finding someone else attractive necessarily a sign that you love your partner less?"
+        ]
+      },
+      {
+        "speaker": "Lucas",
+        "fr": "Pas nécessairement.",
+        "en": [
+          "Not necessarily.",
+          "Not always.",
+          "Not as a rule."
+        ]
+      },
+      {
+        "speaker": "Lucas",
+        "fr": "Mais il y a une différence entre trouver quelqu'un attirant et décider de coucher avec cette personne.",
+        "en": [
+          "But there's a difference between finding someone attractive and deciding to sleep with them.",
+          "But being attracted to someone is one thing; choosing to sleep with them is another.",
+          "But thinking someone is attractive isn't the same as choosing to have sex with them."
+        ]
+      },
+      {
+        "speaker": "Emma",
+        "fr": "Bien sûr.",
+        "en": [
+          "Of course.",
+          "Sure.",
+          "Absolutely."
+        ]
+      },
+      {
+        "speaker": "Emma",
+        "fr": "Mais pourquoi est-ce qu'on considère automatiquement que l'exclusivité sexuelle est indispensable à une relation amoureuse ?",
+        "en": [
+          "But why do we automatically assume that sexual exclusivity is essential to a romantic relationship?",
+          "But why do we take it for granted that a loving relationship has to be sexually exclusive?",
+          "But why is sexual exclusivity automatically seen as a requirement for a romantic relationship?"
+        ]
+      },
+      {
+        "speaker": "Lucas",
+        "fr": "Je ne sais pas.",
+        "en": [
+          "I don't know.",
+          "I'm not sure.",
+          "Hard to say."
+        ]
+      },
+      {
+        "speaker": "Lucas",
+        "fr": "Peut-être parce que, pour beaucoup de gens, c'est justement ce qui rend une relation spéciale.",
+        "en": [
+          "Maybe because, for a lot of people, that's exactly what makes a relationship special.",
+          "Perhaps that's precisely what makes a relationship special for many people.",
+          "Maybe a lot of people see that as what sets a romantic relationship apart."
+        ]
+      },
+      {
+        "speaker": "Emma",
+        "fr": "Pourtant, tu peux avoir une connexion émotionnelle très forte avec quelqu'un sans avoir besoin de tout partager exclusivement avec cette personne.",
+        "en": [
+          "And yet, you can have a really strong emotional connection with someone without needing to share everything exclusively with them.",
+          "Still, you can be deeply connected to someone emotionally without making every part of your life exclusive to them.",
+          "But having a deep emotional bond with someone doesn't mean you need to share everything with them alone."
+        ]
+      },
+      {
+        "speaker": "Lucas",
+        "fr": "C'est vrai, mais j'aurais du mal à imaginer ma copine rentrer à la maison après avoir passé la nuit avec un autre homme.",
+        "en": [
+          "True, but I'd have a hard time imagining my girlfriend coming home after spending the night with another man.",
+          "That's true, but I think I'd struggle to picture my girlfriend coming home after a night with another guy.",
+          "Fair enough, but it'd be difficult for me to imagine my girlfriend coming back home after she'd spent the night with another man."
+        ]
+      },
+      {
+        "speaker": "Emma",
+        "fr": "Même si tu savais qu'elle t'aime et qu'elle n'a aucune intention de te quitter ?",
+        "en": [
+          "Even if you knew she loved you and had no intention of leaving you?",
+          "Even if you knew she was in love with you and wasn't planning to leave?",
+          "Even if you were sure she loved you and wasn't going anywhere?"
+        ]
+      },
+      {
+        "speaker": "Lucas",
+        "fr": "Oui.",
+        "en": [
+          "Yes.",
+          "Yeah.",
+          "I think so."
+        ]
+      },
+      {
+        "speaker": "Lucas",
+        "fr": "Je crois que je finirais par me comparer à lui, même si je ne le voulais pas.",
+        "en": [
+          "I think I'd end up comparing myself to him, even if I didn't want to.",
+          "I'd probably find myself comparing myself to him, whether I wanted to or not.",
+          "I reckon I'd eventually start comparing myself with him, even against my own wishes."
+        ]
+      },
+      {
+        "speaker": "Emma",
+        "fr": "Tu ne penses pas que ça pourrait justement être l'occasion de travailler sur tes insécurités ?",
+        "en": [
+          "Don't you think that could actually be an opportunity to work on your insecurities?",
+          "Couldn't that be a chance to deal with some of your insecurities?",
+          "Do you think it might actually give you a chance to address your insecurities?"
+        ]
+      },
+      {
+        "speaker": "Lucas",
+        "fr": "Peut-être, mais je ne suis pas convaincu qu'une relation soit censée nous obliger à affronter toutes nos peurs.",
+        "en": [
+          "Maybe, but I'm not convinced a relationship is supposed to force us to face all our fears.",
+          "Perhaps, but I don't think relationships should necessarily make us confront every fear we have.",
+          "Possibly, but I'm not sure a relationship should require us to deal with all of our fears."
+        ]
+      },
+      {
+        "speaker": "Emma",
+        "fr": "Je comprends ce que tu veux dire.",
+        "en": [
+          "I see what you mean.",
+          "I get where you're coming from.",
+          "I understand your point."
+        ]
+      },
+      {
+        "speaker": "Emma",
+        "fr": "Cela dit, la jalousie existe aussi dans les relations monogames.",
+        "en": [
+          "That said, jealousy exists in monogamous relationships too.",
+          "Having said that, people get jealous in monogamous relationships as well.",
+          "Still, monogamy doesn't prevent jealousy either."
+        ]
+      },
+      {
+        "speaker": "Lucas",
+        "fr": "Évidemment.",
+        "en": [
+          "Obviously.",
+          "Of course.",
+          "Sure."
+        ]
+      },
+      {
+        "speaker": "Lucas",
+        "fr": "Sauf que dans une relation ouverte, tu multiplies les situations susceptibles de provoquer de la jalousie.",
+        "en": [
+          "Except that in an open relationship, you create more situations that could trigger jealousy.",
+          "The difference is that an open relationship gives you more opportunities to feel jealous.",
+          "But when you're in an open relationship, there are more situations where jealousy might arise."
+        ]
+      },
+      {
+        "speaker": "Emma",
+        "fr": "Pas forcément.",
+        "en": [
+          "Not necessarily.",
+          "That's not always the case.",
+          "Not in every case."
+        ]
+      },
+      {
+        "speaker": "Emma",
+        "fr": "Certains couples disent qu'ils sont devenus beaucoup plus honnêtes l'un envers l'autre depuis qu'ils ont ouvert leur relation.",
+        "en": [
+          "Some couples say they've become much more honest with each other since they opened up their relationship.",
+          "Some couples say they've been much more open with one another since opening their relationship.",
+          "According to some couples, opening up their relationship has made them much more honest with each other."
+        ]
+      },
+      {
+        "speaker": "Lucas",
+        "fr": "C'est possible.",
+        "en": [
+          "That's possible.",
+          "Could be.",
+          "That may be true."
+        ]
+      },
+      {
+        "speaker": "Lucas",
+        "fr": "Mais je me demande combien de couples le font parce qu'ils en ont réellement envie, et combien le font simplement pour éviter de perdre leur partenaire.",
+        "en": [
+          "But I wonder how many couples do it because they genuinely want to, and how many do it just to avoid losing their partner.",
+          "But I wonder how many couples actually want that, and how many only go along with it because they're afraid of losing their partner.",
+          "But I'm curious how many couples choose it out of genuine desire and how many do so just to keep their partner from leaving."
+        ]
+      },
+      {
+        "speaker": "Emma",
+        "fr": "C'est un bon argument.",
+        "en": [
+          "That's a good point.",
+          "That's a fair argument.",
+          "You've got a point there."
+        ]
+      },
+      {
+        "speaker": "Emma",
+        "fr": "Si l'un des deux accepte uniquement pour faire plaisir à l'autre, ça risque de mal finir.",
+        "en": [
+          "If one of them agrees just to please the other, it could end badly.",
+          "If one partner only goes along with it to make the other happy, things might not end well.",
+          "It's likely to go wrong if one of them is only agreeing to keep the other happy."
+        ]
+      },
+      {
+        "speaker": "Lucas",
+        "fr": "Exactement.",
+        "en": [
+          "Exactly.",
+          "That's right.",
+          "Precisely."
+        ]
+      },
+      {
+        "speaker": "Lucas",
+        "fr": "Imagine que ta copine te dise qu'elle a besoin de voir d'autres personnes pour être pleinement heureuse.",
+        "en": [
+          "Imagine your girlfriend told you she needed to see other people to be completely happy.",
+          "Suppose your girlfriend said she needed to date other people to feel fully happy.",
+          "Picture your girlfriend telling you that she needs to see other people to be truly happy."
+        ]
+      },
+      {
+        "speaker": "Lucas",
+        "fr": "Tu réagirais comment ?",
+        "en": [
+          "How would you react?",
+          "How would you feel about that?",
+          "What would your reaction be?"
+        ]
+      },
+      {
+        "speaker": "Emma",
+        "fr": "Franchement ?",
+        "en": [
+          "Honestly?",
+          "You want the truth?",
+          "To be completely honest?"
+        ]
+      },
+      {
+        "speaker": "Emma",
+        "fr": "Je pense que je serais blessée au début.",
+        "en": [
+          "I think I'd be hurt at first.",
+          "I'd probably feel hurt initially.",
+          "I reckon it would hurt at first."
+        ]
+      },
+      {
+        "speaker": "Emma",
+        "fr": "J'aurais probablement l'impression de ne pas lui suffire.",
+        "en": [
+          "I'd probably feel like I wasn't enough for her.",
+          "I would probably get the feeling that I wasn't enough for her.",
+          "I'd likely feel that I couldn't give her enough."
+        ]
+      },
+      {
+        "speaker": "Lucas",
+        "fr": "Voilà.",
+        "en": [
+          "There you go.",
+          "Exactly.",
+          "That's it."
+        ]
+      },
+      {
+        "speaker": "Lucas",
+        "fr": "C'est précisément ce qui me dérange dans cette idée.",
+        "en": [
+          "That's exactly what bothers me about the idea.",
+          "That's precisely what makes me uncomfortable with it.",
+          "That's the part of it I struggle with."
+        ]
+      },
+      {
+        "speaker": "Emma",
+        "fr": "Attends, je n'ai pas dit que je refuserais.",
+        "en": [
+          "Wait, I didn't say I'd refuse.",
+          "Hold on, I never said I'd say no.",
+          "Hang on, I'm not saying I wouldn't agree to it."
+        ]
+      },
+      {
+        "speaker": "Emma",
+        "fr": "J'aurais simplement besoin de comprendre ce qui lui manque et ce qu'elle recherche ailleurs.",
+        "en": [
+          "I'd just need to understand what she's missing and what she's looking for elsewhere.",
+          "I'd simply want to know what she feels is lacking and what she's hoping to find elsewhere.",
+          "I'd just need to figure out what she feels she's missing and what she's seeking outside the relationship."
+        ]
+      },
+      {
+        "speaker": "Lucas",
+        "fr": "Et si elle te disait qu'il ne lui manque absolument rien, mais qu'elle veut simplement vivre d'autres expériences ?",
+        "en": [
+          "What if she told you she wasn't missing anything at all, but just wanted to have other experiences?",
+          "And what if she said nothing was missing from the relationship and she simply wanted to experience other things?",
+          "What if she told you she had everything she needed but just wanted to try something different?"
+        ]
+      },
+      {
+        "speaker": "Emma",
+        "fr": "Je trouverais ça plus facile à accepter, je pense.",
+        "en": [
+          "I think I'd find that easier to accept.",
+          "That would probably be easier for me to come to terms with.",
+          "I reckon I'd have an easier time accepting that."
+        ]
+      },
+      {
+        "speaker": "Emma",
+        "fr": "Au moins, ce ne serait pas une remise en question de notre relation.",
+        "en": [
+          "At least it wouldn't mean she was questioning our relationship.",
+          "At least it wouldn't call our relationship into question.",
+          "At least it wouldn't suggest there was something wrong with our relationship."
+        ]
+      },
+      {
+        "speaker": "Lucas",
+        "fr": "Tu vois, moi, c'est presque l'inverse.",
+        "en": [
+          "See, for me it's almost the opposite.",
+          "You see, I feel pretty much the other way around.",
+          "That's funny, I see it almost the other way round."
+        ]
+      },
+      {
+        "speaker": "Lucas",
+        "fr": "Je préférerais qu'on essaie d'améliorer notre relation plutôt que d'aller chercher quelque chose ailleurs.",
+        "en": [
+          "I'd rather we tried to improve our relationship than went looking for something elsewhere.",
+          "I'd prefer us to work on our relationship instead of looking for something outside it.",
+          "I'd rather work on making our relationship better than seek something elsewhere."
+        ]
+      },
+      {
+        "speaker": "Emma",
+        "fr": "Mais tu pars du principe qu'une seule personne devrait pouvoir répondre à tous tes besoins.",
+        "en": [
+          "But you're assuming one person should be able to meet all your needs.",
+          "But that assumes a single person ought to be able to fulfil all your needs.",
+          "But you're taking it for granted that one person should be able to give you everything you need."
+        ]
+      },
+      {
+        "speaker": "Lucas",
+        "fr": "Pas du tout.",
+        "en": [
+          "Not at all.",
+          "No, not at all.",
+          "Absolutely not."
+        ]
+      },
+      {
+        "speaker": "Lucas",
+        "fr": "J'ai des amis, des passions et une vie en dehors de mon couple.",
+        "en": [
+          "I have friends, interests and a life outside my relationship.",
+          "I've got friends, hobbies and a life of my own outside the relationship.",
+          "I have my own friendships, passions and a life beyond my relationship."
+        ]
+      },
+      {
+        "speaker": "Lucas",
+        "fr": "Je ne demande pas à ma partenaire de tout m'apporter.",
+        "en": [
+          "I don't expect my partner to give me everything.",
+          "I'm not asking my partner to meet every need I have.",
+          "I don't rely on my partner for absolutely everything."
+        ]
+      },
+      {
+        "speaker": "Emma",
+        "fr": "Alors pourquoi est-ce que la sexualité devrait être différente ?",
+        "en": [
+          "So why should sex be any different?",
+          "Then why should sexuality be treated differently?",
+          "So what makes sex an exception?"
+        ]
+      },
+      {
+        "speaker": "Lucas",
+        "fr": "Parce que pour moi, elle est liée à l'intimité amoureuse.",
+        "en": [
+          "Because, for me, it's tied to romantic intimacy.",
+          "Because I associate it with intimacy in a romantic relationship.",
+          "Because the way I see it, sex is connected to romantic intimacy."
+        ]
+      },
+      {
+        "speaker": "Lucas",
+        "fr": "Je sais que tout le monde ne voit pas les choses de cette façon, mais c'est important à mes yeux.",
+        "en": [
+          "I know not everyone sees it that way, but it's important to me.",
+          "I realise not everybody shares that view, but it matters to me.",
+          "I know other people see things differently, but it's something I value."
+        ]
+      },
+      {
+        "speaker": "Emma",
+        "fr": "C'est justement ça qui est intéressant.",
+        "en": [
+          "That's exactly what's interesting about it.",
+          "That's the interesting part.",
+          "That's precisely what makes it interesting."
+        ]
+      },
+      {
+        "speaker": "Emma",
+        "fr": "On a tendance à considérer notre propre vision du couple comme la seule qui soit normale.",
+        "en": [
+          "We tend to see our own view of relationships as the only normal one.",
+          "We have a tendency to assume our idea of a relationship is the only normal one.",
+          "We often treat our own way of looking at relationships as the only acceptable norm."
+        ]
+      },
+      {
+        "speaker": "Lucas",
+        "fr": "Je suis d'accord.",
+        "en": [
+          "I agree.",
+          "I'm with you on that.",
+          "I think you're right about that."
+        ]
+      },
+      {
+        "speaker": "Lucas",
+        "fr": "Et je ne pense pas qu'une relation ouverte soit forcément moins sincère ou moins profonde qu'une relation monogame.",
+        "en": [
+          "And I don't think an open relationship is necessarily less genuine or less meaningful than a monogamous one.",
+          "And I wouldn't say open relationships are inherently less sincere or less deep than monogamous relationships.",
+          "And I don't believe being in an open relationship automatically makes it any less authentic or meaningful than a monogamous one."
+        ]
+      },
+      {
+        "speaker": "Emma",
+        "fr": "Mais tu ne pourrais pas en avoir une toi-même ?",
+        "en": [
+          "But you couldn't be in one yourself?",
+          "But you wouldn't be able to have one yourself?",
+          "But you don't think you could have an open relationship yourself?"
+        ]
+      },
+      {
+        "speaker": "Lucas",
+        "fr": "Pas dans l'état d'esprit où je suis aujourd'hui.",
+        "en": [
+          "Not with the mindset I have right now.",
+          "Not given where I am mentally at the moment.",
+          "Not the way I feel about things right now."
+        ]
+      },
+      {
+        "speaker": "Lucas",
+        "fr": "Cela dit, je ne peux pas affirmer que je penserai toujours la même chose.",
+        "en": [
+          "That said, I can't say I'll always feel the same way.",
+          "Having said that, I can't be sure my views will never change.",
+          "Still, I can't claim I'll always think like this."
+        ]
+      },
+      {
+        "speaker": "Emma",
+        "fr": "C'est marrant, parce que moi, je suis assez ouverte à l'idée en théorie, mais je ne sais pas comment je réagirais si je me retrouvais réellement dans cette situation.",
+        "en": [
+          "It's funny, because I'm quite open to the idea in theory, but I don't know how I'd react if I actually found myself in that situation.",
+          "Funny enough, I'm fairly receptive to the idea in principle, but I'm not sure how I'd feel if it actually happened to me.",
+          "What's funny is that I'm pretty open to it in theory, but I have no idea how I'd respond if I were actually in that position."
+        ]
+      },
+      {
+        "speaker": "Lucas",
+        "fr": "C'est toujours plus facile de défendre un principe quand on n'a pas à en subir les conséquences.",
+        "en": [
+          "It's always easier to defend a principle when you don't have to deal with the consequences.",
+          "It's much easier to stand up for an idea when you're not the one who has to live with the consequences.",
+          "It's always easier to argue for something when you don't have to face the fallout yourself."
+        ]
+      },
+      {
+        "speaker": "Emma",
+        "fr": "C'est vrai.",
+        "en": [
+          "That's true.",
+          "Fair point.",
+          "You're right."
+        ]
+      },
+      {
+        "speaker": "Emma",
+        "fr": "Et puis il y a quelque chose dont on n'a pas parlé : qu'est-ce qui se passe si l'un des deux finit par tomber amoureux de quelqu'un d'autre ?",
+        "en": [
+          "And there's something we haven't talked about: what happens if one of them ends up falling in love with someone else?",
+          "There's also one thing we haven't discussed: what if one partner eventually falls for someone else?",
+          "And we haven't touched on one issue: what happens if either of them ends up in love with another person?"
+        ]
+      },
+      {
+        "speaker": "Lucas",
+        "fr": "C'est probablement le risque qui m'inquiéterait le plus.",
+        "en": [
+          "That's probably the risk that would worry me the most.",
+          "That's probably what I'd be most concerned about.",
+          "I think that's the risk I'd be most worried about."
+        ]
+      },
+      {
+        "speaker": "Emma",
+        "fr": "Pourtant, ça peut aussi arriver dans une relation monogame.",
+        "en": [
+          "But that can happen in a monogamous relationship too.",
+          "And yet, the same thing can happen when you're monogamous.",
+          "Still, monogamy doesn't stop that from happening either."
+        ]
+      },
+      {
+        "speaker": "Lucas",
+        "fr": "Bien sûr.",
+        "en": [
+          "Of course.",
+          "Sure.",
+          "Absolutely."
+        ]
+      },
+      {
+        "speaker": "Lucas",
+        "fr": "Mais je pense qu'en multipliant les rencontres intimes, tu augmentes les chances que ça arrive.",
+        "en": [
+          "But I think the more intimate encounters you have, the more likely that is to happen.",
+          "But I think having more intimate encounters increases the chances of it happening.",
+          "But in my view, getting intimate with more people makes that outcome more likely."
+        ]
+      },
+      {
+        "speaker": "Emma",
+        "fr": "Peut-être.",
+        "en": [
+          "Maybe.",
+          "Perhaps.",
+          "Possibly."
+        ]
+      },
+      {
+        "speaker": "Emma",
+        "fr": "Après, on ne choisit pas toujours de qui on tombe amoureux, qu'on soit dans une relation ouverte ou non.",
+        "en": [
+          "Still, you don't always get to choose who you fall in love with, whether you're in an open relationship or not.",
+          "Then again, we can't always control who we fall for, regardless of whether our relationship is open.",
+          "But we don't always have a say in who we fall in love with, open relationship or not."
+        ]
+      },
+      {
+        "speaker": "Lucas",
+        "fr": "Non, mais on peut choisir les situations dans lesquelles on se met.",
+        "en": [
+          "No, but we can choose the situations we put ourselves in.",
+          "No, but we do have some control over the situations we get into.",
+          "True, but we can decide what situations we expose ourselves to."
+        ]
+      },
+      {
+        "speaker": "Emma",
+        "fr": "Donc, selon toi, être fidèle, ce n'est pas seulement résister à la tentation, c'est aussi éviter certaines situations ?",
+        "en": [
+          "So, in your view, being faithful isn't just about resisting temptation; it's also about avoiding certain situations?",
+          "So you think staying faithful involves not only resisting temptation but also steering clear of certain situations?",
+          "So for you, fidelity is about avoiding certain situations as well as resisting temptation?"
+        ]
+      },
+      {
+        "speaker": "Lucas",
+        "fr": "En quelque sorte, oui.",
+        "en": [
+          "In a way, yes.",
+          "Sort of, yeah.",
+          "To some extent, yes."
+        ]
+      },
+      {
+        "speaker": "Lucas",
+        "fr": "Mais je reconnais que ça dépend surtout des limites que chaque couple décide de fixer.",
+        "en": [
+          "But I realise it mostly depends on the boundaries each couple decides to set.",
+          "But I admit it largely comes down to the boundaries each couple agrees on.",
+          "But I acknowledge that it mainly depends on what limits each couple chooses to establish."
+        ]
+      },
+      {
+        "speaker": "Emma",
+        "fr": "Finalement, je crois qu'on est d'accord sur l'essentiel : ce qui compte, ce n'est pas tellement le type de relation, mais le fait que les deux personnes veuillent réellement la même chose.",
+        "en": [
+          "In the end, I think we agree on what matters most: it's not so much the type of relationship as whether both people genuinely want the same thing.",
+          "Ultimately, I think we're on the same page about the important part: what matters isn't really the kind of relationship, but that both partners truly want the same thing.",
+          "I think we agree on the main point after all: the type of relationship matters less than both people genuinely wanting the same thing."
+        ]
+      },
+      {
+        "speaker": "Lucas",
+        "fr": "Exactement.",
+        "en": [
+          "Exactly.",
+          "That's right.",
+          "Precisely."
+        ]
+      },
+      {
+        "speaker": "Lucas",
+        "fr": "Et qu'aucune des deux n'ait à sacrifier ses propres besoins juste pour empêcher l'autre de partir.",
+        "en": [
+          "And that neither of them should have to sacrifice their own needs just to stop the other from leaving.",
+          "And neither person should have to give up their own needs just to keep their partner around.",
+          "And that neither partner has to put their own needs aside simply to keep the other from walking away."
+        ]
+      },
+      {
+        "speaker": "Emma",
+        "fr": "Tu vois, on a réussi à se mettre d'accord sans changer d'avis !",
+        "en": [
+          "See, we managed to agree without changing our minds!",
+          "Look at that, we found common ground without either of us changing our mind!",
+          "See, we came to an agreement without having to change our opinions!"
+        ]
+      },
+      {
+        "speaker": "Lucas",
+        "fr": "Pour une fois !",
+        "en": [
+          "For once!",
+          "For a change!",
+          "Just this once!"
+        ]
+      }
+    ]
+  }
+]

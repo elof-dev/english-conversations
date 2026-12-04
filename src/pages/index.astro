@@ -1,0 +1,22 @@
+---
+import conversations from '../data/conversations.json';
+import '../styles/global.css';
+const categories = [...new Set(conversations.map(c => c.category))];
+---
+<!doctype html>
+<html lang="fr"><head><meta charset="utf-8"/><meta name="viewport" content="width=device-width, initial-scale=1"/><title>English Conversations</title></head>
+<body><main class="shell">
+<header class="brand"><a href="/">English<span> Conversations</span></a><span class="tag">FR → EN</span></header>
+<section id="home">
+<div class="intro"><p class="eyebrow">À ton rythme</p><h1>Et si on en parlait ?</h1><p>Explore des idées, nuance tes opinions et trouve tes mots en anglais.</p></div>
+<button id="resume" class="primary" hidden>Reprendre ma dernière conversation</button>
+{categories.map(category => <section class="category"><h2>{category}</h2>{conversations.filter(c => c.category === category).map(c => <button class="topic" data-open={c.id}><span><strong>{c.title}</strong><small>{c.description}</small><small class="status" data-status={c.id}>Non commencée</small></span><span aria-hidden="true">→</span></button>)}</section>)}
+</section>
+<section id="conversation" hidden>
+<button id="back" class="back">← Tous les sujets</button>
+<h1 id="title"></h1><p id="context" class="context"></p><p id="position" class="position" aria-live="polite"></p>
+<div id="history" class="history"></div>
+<section id="exercise" class="exercise"><div id="prompt"></div><form id="answer-form"><label for="answer">Ta traduction</label><textarea id="answer" rows="3" lang="en" placeholder="Write your translation…" autocomplete="off" spellcheck="false"></textarea><button id="verify" class="primary" type="submit">Vérifier</button></form><div id="corrections" hidden><h2>Trois façons de le dire</h2><div id="options"></div><button id="next" class="primary" type="button">Continuer →</button></div></section>
+<section id="finished" hidden class="exercise"><h2>Conversation terminée</h2><p>Tu peux relire tous les échanges et les traductions ci-dessus.</p><button id="finish-home" class="primary">Retour aux sujets</button></section>
+</section><p id="storage-warning" role="status" hidden>La sauvegarde locale est indisponible. Ta progression risque d'être perdue à la fermeture.</p>
+</main><script>import '../scripts/app';</script></body></html>
